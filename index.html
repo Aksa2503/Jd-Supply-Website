@@ -1,117 +1,160 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="JD SUPPLIES provides hotel and resort supplies in Wai, Panchgani and Mahabaleshwar.">
-  <title>JD SUPPLIES | Hotel & Resort Supplies</title>
+  <meta name="description" content="JD SUPPLIES - Hotel and resort supplies, guest amenities, linen, housekeeping, kitchen and hospitality essentials.">
+  <meta name="theme-color" content="#102f50">
+  <title>JD SUPPLIES | The Hospitality Collection</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="topbar">
-    <a class="brand" href="#">JD <span>SUPPLIES</span></a>
-    <a class="contact-button" href="#contact">Contact Us</a>
+    <a class="brand" href="#">
+      <span class="brand-mark">JD</span>
+      <span class="brand-copy">
+        <strong>SUPPLIES</strong>
+        <small>THE HOSPITALITY COLLECTION</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <label class="search-box" for="product-search">
+        <span>⌕</span>
+        <input type="search" id="product-search" placeholder="Search products..." autocomplete="off">
+      </label>
+      <a class="whatsapp-icon" href="https://wa.me/919270043787" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">YOUR LOCAL HOSPITALITY SUPPLY PARTNER</p>
-      <h1>Everything Your Property Needs.</h1>
-      <p class="intro">
-        Hotel and resort essentials, supplied with care.
-        Serving Wai, Panchgani and Mahabaleshwar.
-      </p>
-      <a class="gold-button" href="#products">Explore Our Products</a>
+      <div class="hero-content">
+        <p class="eyebrow">THE HOSPITALITY COLLECTION</p>
+        <h1>Everything Your Property Needs.</h1>
+        <p class="hero-description">
+          Thoughtfully selected essentials for hotels, resorts, lodges and homestays.
+        </p>
+        <a class="gold-button" href="#products">Explore Our Collection <span>→</span></a>
+      </div>
+      <div class="hero-decoration"></div>
     </section>
 
     <section class="section" id="products">
       <p class="eyebrow">OUR PRODUCT RANGE</p>
       <h2>Supplies for Every Stay</h2>
       <p class="section-intro">
-        Practical essentials for hotels, resorts, lodges and homestays.
+        Practical hospitality essentials, bringing comfort and convenience to every property.
       </p>
 
-      <!-- Detailed Product Catalogue -->
-      <div class="catalogue" id="full-catalogue">
-        <h3>Explore Our Full Catalogue</h3>
-        <p class="catalogue-intro">
-          Browse our product categories or search for a specific item.
-        </p>
+      <div class="product-grid">
+        <article class="product-card">
+          <span class="product-icon">▤</span>
+          <h3>Linen & Room</h3>
+          <p>Bedsheets, towels, pillow covers, blankets and hangers.</p>
+        </article>
+        <article class="product-card">
+          <span class="product-icon">✦</span>
+          <h3>Guest Amenities</h3>
+          <p>Soap, shampoo, dental kits, slippers and tissues.</p>
+        </article>
+        <article class="product-card">
+          <span class="product-icon">✧</span>
+          <h3>Housekeeping</h3>
+          <p>Cleaning chemicals, laundry supplies, garbage bags, mops and gloves.</p>
+        </article>
+        <article class="product-card">
+          <span class="product-icon">◇</span>
+          <h3>Hotel Essentials</h3>
+          <p>Kettles, tea and coffee, cups, glasses and water bottles.</p>
+        </article>
+        <article class="product-card">
+          <span class="product-icon">＋</span>
+          <h3>More Supplies</h3>
+          <p>Staff uniforms, mattresses, pillows, crockery and cutlery.</p>
+        </article>
+      </div>
 
-        <label class="catalogue-search-label" for="product-search">
-          Search products
-        </label>
-        <input
-          type="search"
-          id="product-search"
-          class="catalogue-search"
-          placeholder="Try bedsheets, towels, cleaning supplies..."
-          autocomplete="off"
-        >
+      <div class="catalogue" id="full-catalogue">
+        <div class="catalogue-heading">
+          <p class="eyebrow">THE COMPLETE COLLECTION</p>
+          <h2>Explore Our Full Catalogue</h2>
+          <p class="catalogue-intro">Explore our wide range of hospitality products by category.</p>
+        </div>
 
         <p id="search-results-count" aria-live="polite">
           Browse our categories below.
         </p>
 
-        <div id="catalogue-categories" class="catalogue-grid">
-          <!-- Product categories will be added here by script.js -->
-        </div>
+        <div id="catalogue-categories" class="catalogue-grid"></div>
 
         <p id="no-results" class="no-results" hidden>
           No matching products found. Try another search or contact us.
         </p>
 
         <div class="catalogue-enquiry">
-          <p>Looking for a specific product or bulk quantity?</p>
-          <a
-            class="gold-button"
-            href="https://wa.me/919270043787"
-            target="_blank"
-            rel="noopener"
-          >
-            Ask Us on WhatsApp
+          <span class="enquiry-line"></span>
+          <p>Have a product requirement?</p>
+          <h3>Let's find the right supplies for your property.</h3>
+          <a class="gold-button" href="https://wa.me/919270043787" target="_blank" rel="noopener">
+            Enquire on WhatsApp →
           </a>
         </div>
       </div>
-
-
-      <p class="availability">
-        Product availability and specifications can be confirmed with us.
-      </p>
     </section>
 
-    <section class="service-strip">
-      <span>Bulk Supply</span>
-      <span>Local Delivery</span>
-      <span>Quality Products</span>
+    <section class="service-strip" id="about">
+      <div><span>01</span><strong>Wide Product Range</strong></div>
+      <div><span>02</span><strong>Bulk Supply Support</strong></div>
+      <div><span>03</span><strong>Quality Essentials</strong></div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <p class="eyebrow">LET'S WORK TOGETHER</p>
-      <h2>Stock Up with JD SUPPLIES</h2>
-      <p class="section-intro">
-        Contact us for product details, bulk requirements and quotations.
-      </p>
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-heading">
+          <p class="eyebrow">LET'S WORK TOGETHER</p>
+          <h2>Make Your Property<br>Guest-Ready.</h2>
+          <p>Get in touch for product details, bulk requirements and quotations.</p>
+        </div>
 
-      <div class="contact-details">
-        <p><strong>Phone 1:</strong> <a href="tel:+919270043787">9270043787</a></p>
-        <p><strong>Phone 2:</strong> <a href="tel:+919112220115">9112220115</a></p>
-        <p><strong>Service Areas:</strong> Wai · Panchgani · Mahabaleshwar</p>
-        <p><strong>Address:</strong> 981, Bhramanshahi, opposite road to Chocolate Bicklet, near Axis Bank, opposite Sadhna Dairy, Wai 412803.</p>
+        <div class="contact-card">
+          <p class="contact-label">GET IN TOUCH</p>
+          <div class="contact-item">
+            <span>PHONE</span>
+            <a href="tel:+919270043787">9270043787</a>
+          </div>
+          <div class="contact-item">
+            <span>PHONE</span>
+            <a href="tel:+919112220115">9112220115</a>
+          </div>
+          <div class="contact-item">
+            <span>EMAIL</span>
+            <a href="mailto:jdsupplies4@gmail.com">jdsupplies4@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span>ADDRESS</span>
+            <p>981, Bhramanshahi, opposite road to Chocolate Bicklet, near Axis Bank, opposite Sadhna Dairy, Wai 412803.</p>
+          </div>
+          <a class="gold-button contact-cta" href="https://wa.me/919270043787" target="_blank" rel="noopener">
+            Contact on WhatsApp →
+          </a>
+        </div>
       </div>
-
-      <a class="gold-button" href="https://wa.me/919270043787" target="_blank" rel="noopener">
-        Enquire on WhatsApp
-      </a>
     </section>
   </main>
 
   <footer>
-    <p>JD SUPPLIES</p>
-    <p>Hotel & Resort Supplies</p>
-    <p>Wai · Panchgani · Mahabaleshwar</p>
-    <small>Contact us to confirm current product availability.</small>
+    <a class="footer-brand" href="#">JD <span>SUPPLIES</span></a>
+    <p>THE HOSPITALITY COLLECTION</p>
+    <small>Hotel & Resort Supplies · Product availability can be confirmed with us.</small>
+    <div class="footer-bottom">© 2026 JD SUPPLIES. All rights reserved.</div>
   </footer>
 
   <script src="script.js"></script>
